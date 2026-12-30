@@ -1,0 +1,6 @@
+SUB-0383
+Approved with Suggestions
+StudyBuddy: YouTube Study Assistant and Tracker · Full Stack Web & Mobile App Development · submitted 20 Dec 2026, 10:03 PM
+Decided 21 Dec 2026, 05:27 PM
+Remarks: The team is advised to strengthen the system architecture, define reliable transcript extraction and fallback mechanisms, implement secure authentication and data synchronization, and establish measurable testing and performance benchmarks. The team should also validate the accuracy and usefulness of AI-generated study materials through practical testing. Define how actual learning progress and topic mastery will be calculated rather than relying only on video watch percentage.
+Suggestions: The team is advised to strengthen the system architecture, define reliable transcript extraction and fallback mechanisms, implement secure authentication and data synchronization, and establish measurable testing and performance benchmarks. The team should also validate the accuracy and usefulness of AI-generated study materials through practical testing. Define how actual learning progress and topic mastery will be calculated rather than relying only on video watch percentage.
